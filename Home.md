@@ -24,7 +24,7 @@ https://support.google.com/cardboard/manufacturers/answer/6322155?hl=en
 In order to install the game in your Android device you need to download and install the signed aph in the "build" folder of this repository. 
 
 Once installed, the menu page will be shown:
-![menu screenshot](https://previews.dropbox.com/p/thumb/AAyCl8Ysi5Gm6oBdlICa18MgAm6nFAnBcLX95eMlyufor8cjc5agHHNRLw1BIJZzRzJqVFVC4To9SNj1CVqBVhCMjScYBXXgOLbzOLuyXxtQM_wOxlgXlQXpeUHQxRsuFXTcHRC0oEVzydVrb9UpoCnB-MWI0Bc80T0_qpgUMGu7-bWyHSBcczDI2F0yJbzPR_jv19UD-XFaZvjXiYGAcMbW9GHPv6BRldyO4axXDoIkNExLLAwsxAdVZMYcYeIj3HBdHiidPY4p3gntyCOg5mlUfvWh2LGMrsLnvKBIS538zC4xckxHnCJ7YOSe8PIar57UUjWvsF3UEQFuSqEMeTrcIy_n796d_pUqNlbVAciPmw/p.jpeg)
+![Menu Screenshot](https://i.imgur.com/YKdyPpn.jpg)
 
 The controler or keyboard device must be conected to your android device.
 
