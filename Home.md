@@ -11,7 +11,7 @@ with no aditional libraries.
 
 During its development I have tried to be as close as posible to the original game, graphicaly and in game mechanics.
 ![screenshot](https://i.imgur.com/rRU5WsK.jpg)
-![scrrenshot](https://imgur.com/8qSSCWF)
+![scrrenshot](https://i.imgur.com/8qSSCWF.jpg)
 ![screenshot](https://i.imgur.com/KDAQGMt.jpg)
 
 # How to play# 
