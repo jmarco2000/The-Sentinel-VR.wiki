@@ -26,6 +26,8 @@ Once installed, the menu page will be shown:
 
 The controler or keyboard device must be connected to your Android device.
 
+[VIDEO WITH GAMEPLAY](https://youtu.be/GUoxbYMGtj4)
+
 First, touch on the screen to choose the "SETUP" button.
 Using your controler or keyboard device, press the keys you want to map to any of the game functions:
 
